@@ -1,0 +1,62 @@
+{
+  "name": "agent-api-kit",
+  "version": "0.5.0",
+  "description": "Tiny, embeddable LLM API kit for agents: one config for 5 API formats (OpenAI Chat/Responses, Anthropic, Gemini, Ollama), auto model discovery, streaming, a tool loop, JSON extraction, and an embeddable settings widget. Zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    },
+    "./ui": "./src/ui.js",
+    "./spec": "./src/spec.js",
+    "./embed": "./web/embed.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "web",
+    "types",
+    "examples",
+    "README.md",
+    "PLAN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "agent",
+    "llm",
+    "api",
+    "openai",
+    "anthropic",
+    "gemini",
+    "ollama",
+    "embeddable",
+    "widget",
+    "model-discovery",
+    "tool-calling",
+    "agent-loop",
+    "streaming",
+    "sse",
+    "openai-compatible",
+    "zero-dependencies"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhishi7u7/agent-api-kit.git"
+  },
+  "homepage": "https://github.com/zhishi7u7/agent-api-kit#readme",
+  "bugs": {
+    "url": "https://github.com/zhishi7u7/agent-api-kit/issues"
+  },
+  "author": "zhishi7u7"
+}

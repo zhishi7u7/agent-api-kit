@@ -1,0 +1,15 @@
+node_modules/
+*.log
+.DS_Store
+agent-api.config.json
+.agent-api-kit/
+coverage/
+data/
+.demo-data/
+.host-demo.log
+.host-demo.pid
+
+# editor / build
+.idea/
+.vscode/
+*.tgz
