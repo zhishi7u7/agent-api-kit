@@ -13,3 +13,4 @@ data/
 .idea/
 .vscode/
 *.tgz
+.local/
