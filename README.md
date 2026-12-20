@@ -1,14 +1,14 @@
 # agent-api-kit
 
-> **Tiny, embeddable LLM API kit for agents.** 一份配置（API 格式 + Base URL + 密钥）+ 一个函数，自动发现模型、统一对话/流式/工具循环，还带一张可嵌进任何页面的设置卡片。
+> **给 Agent 用的可嵌入大模型 API 接入小模块。** 一份配置（API 格式 + Base URL + 密钥）+ 一个函数，自动发现模型、统一对话/流式/工具循环，还带一张可嵌进任何页面的设置卡片。
 > 零依赖，Node >= 20，单文件核心（同构，无顶层 Node 导入）。
 
 <p>
-  <a href="#features"><img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-2f7e6d" /></a>
-  <a href="#license"><img alt="license MIT" src="https://img.shields.io/badge/license-MIT-2f7e6d" /></a>
-  <a href="#"><img alt="node >=20" src="https://img.shields.io/badge/node-%3E%3D20-111827" /></a>
-  <a href="#supported-api-formats"><img alt="formats" src="https://img.shields.io/badge/formats-5-111827" /></a>
-  <a href="#built-in-provider-presets"><img alt="presets" src="https://img.shields.io/badge/presets-24-111827" /></a>
+  <a href="#features"><img alt="零依赖" src="https://img.shields.io/badge/%E9%9B%B6%E4%BE%9D%E8%B5%96-0-2f7e6d" /></a>
+  <a href="#许可"><img alt="MIT 许可" src="https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-MIT-2f7e6d" /></a>
+  <a href="#"><img alt="Node ≥ 20" src="https://img.shields.io/badge/Node%20%E2%89%A520-111827" /></a>
+  <a href="#supported-api-formats"><img alt="API 格式" src="https://img.shields.io/badge/API%E6%A0%BC%E5%BC%8F-5-111827" /></a>
+  <a href="#built-in-provider-presets"><img alt="供应商预设" src="https://img.shields.io/badge/%E4%BE%9B%E5%BA%94%E5%95%86%E9%A2%84%E8%AE%BE-24-111827" /></a>
 </p>
 
 ---
@@ -363,6 +363,6 @@ node --test
 
 为了让模块保持小而明白，0.5.0 移除了使用频率低、解释成本高的能力：向量 `embed()` 与 `embedModel`、`textStream()`、`resetStats()`、`runToolsFallback()`、全局 `reasoningEffort`/`defaultMaxTokens`/`maxTokensField`/`streamUsage`/`anthropicVersion`/`retryAfterMaxMs` 等旋钮，以及设置面板的只读模式和「测试连接」按钮。需要时可以用 `stream()`、`fallbackModels`、请求级 `reasoning`、`headers`/`extraBody` 或直接读 `stats()` 组合出来。
 
-## License
+## 许可
 
 MIT © 2026 agent-api-kit contributors — 详见 [LICENSE](LICENSE)。

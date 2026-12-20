@@ -1,7 +1,7 @@
 {
   "name": "agent-api-kit",
   "version": "0.5.0",
-  "description": "Tiny, embeddable LLM API kit for agents: one config for 5 API formats (OpenAI Chat/Responses, Anthropic, Gemini, Ollama), auto model discovery, streaming, a tool loop, JSON extraction, and an embeddable settings widget. Zero dependencies.",
+  "description": "可嵌入任何 Agent 的大模型 API 接入小模块：5 种 API 格式、自动发现模型、流式对话、工具循环、JSON 提取，附可嵌入的设置卡片；零依赖。",
   "type": "module",
   "license": "MIT",
   "engines": {
