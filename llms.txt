@@ -1,0 +1,24 @@
+# agent-api-kit
+
+> 可嵌入任何 Agent 的大模型 API 接入小模块：一份配置（API 格式 + Base URL + 密钥）+ 一个函数，自动发现模型、统一对话/流式对话/工具循环、提取 JSON，附一张能嵌进任何页面的设置卡片。零依赖，Node ≥ 20。
+> Zero-dependency LLM API module for agents: one config plus one function to discover models, unify chat/streaming/tool-calling and extract JSON.
+
+## 安装
+
+```sh
+npm install agent-api-kit
+```
+
+## 能力
+
+- **5 种 API 格式**（OpenAI / Anthropic 等），一份配置即可切换供应商。
+- **自动发现模型**：读取供应商的模型列表，不写死模型名。
+- **统一流式对话与工具循环**：把各家不同的流式与工具调用形状归一。
+- **JSON 提取**：从模型输出里取结构化结果。
+- **可嵌入设置卡片**：一张能放进任何页面的设置面板，不依赖宿主 UI 组件。
+- **零依赖**：单文件核心，同构，无顶层 Node 导入。
+
+## 文档
+
+- README：https://github.com/zhishi7u7/agent-api-kit#readme
+- 作者的其他项目索引：https://zhishi7u7.github.io/llms.txt
